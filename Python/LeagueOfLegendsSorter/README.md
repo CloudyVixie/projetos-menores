@@ -1,19 +1,19 @@
 # League of Legends Sorter
 
-Um sorteador de campeões de League of Legends feito em Python. É possível escolher uma posição ou deixar o programa sortear uma.
+Sorteador de campeões de League of Legends desenvolvido em Python.
 
 ## Como funciona
 
-O programa organiza os campeões por posição: Top, Jungle, Mid, ADC e Support. A partir dessa organização, é possível sortear um campeão de uma função específica ou usar todas as posições.
+Os campeões são organizados por posição: Top, Jungle, Mid, ADC e Support. O programa permite selecionar uma posição específica ou sortear uma posição antes de escolher o campeão.
 
-## O que dá para fazer
+## Funcionalidades
 
-- Escolher uma posição
-- Sortear um campeão da posição escolhida
-- Sortear uma posição
-- Usar listas separadas por função
+- Escolher uma posição.
+- Sortear um campeão da posição escolhida.
+- Sortear uma posição.
+- Manter listas de campeões separadas por função.
 
-## O que pratiquei
+## Conceitos praticados
 
 - Listas e dicionários
 - Funções
@@ -23,7 +23,7 @@ O programa organiza os campeões por posição: Top, Jungle, Mid, ADC e Support.
 
 ## Como executar
 
-Com Python 3 instalado, rode:
+Com Python 3 instalado:
 
 ```bash
 python LeagueOfLegendsSorter.py
@@ -41,4 +41,4 @@ LeagueOfLegendsSorter/
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
