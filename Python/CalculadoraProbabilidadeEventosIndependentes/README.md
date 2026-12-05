@@ -1,31 +1,37 @@
-# Calculadora de Probabilidade
+# Calculadora de Probabilidade de Eventos Independentes
 
-Uma calculadora de terminal feita em Python para estimar quantas tentativas são necessárias para atingir uma chance acumulada desejada.
+Calculadora de terminal em Python que estima quantas tentativas são necessárias para alcançar uma probabilidade acumulada desejada, considerando eventos independentes.
 
 ## Como funciona
 
-Informe a chance de sucesso em uma tentativa e a chance acumulada que deseja alcançar. O programa calcula o número de tentativas considerando que os eventos são independentes.
+O programa recebe a probabilidade de sucesso em uma tentativa e a probabilidade acumulada desejada. Em seguida, calcula o número inteiro de tentativas necessário.
 
-O cálculo usa logaritmos para encontrar a quantidade necessária e arredonda o resultado para cima, garantindo um número inteiro de tentativas.
+Para eventos independentes, a probabilidade de pelo menos um sucesso em (n) tentativas é:
 
-## O que pratiquei
+```text
+P = 1 - (1 - p)^n
+```
 
-- Variáveis e entrada de dados
-- Validação de valores
+O cálculo utiliza logaritmos para isolar o número de tentativas e arredonda o resultado para cima.
+
+## Conceitos praticados
+
+- Entrada e validação de dados
 - Condições e laços
 - Tratamento de erros com `try/except`
-- `math.log()` e `math.ceil()`
-- Uso do módulo `os`
+- Logaritmos com `math.log()`
+- Arredondamento com `math.ceil()`
+- Módulo `os`
 
 ## Como executar
 
-Com Python 3 instalado, rode:
+Com Python 3 instalado:
 
 ```bash
 python CalculadoraProbabilidadeEventosIndependentes.py
 ```
 
-O projeto usa apenas recursos da biblioteca padrão do Python.
+O projeto utiliza apenas a biblioteca padrão do Python.
 
 ## Arquivos
 
@@ -37,4 +43,4 @@ CalculadoraProbabilidadeEventosIndependentes/
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
