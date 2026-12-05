@@ -1,20 +1,18 @@
 # Divisível
 
-Este programa em Python recebe um número inteiro positivo e mostra seus divisores.
+Programa em Python que recebe um número inteiro e apresenta seus divisores.
 
-## Como funciona
+## Como o código funciona
 
-O código testa os números de 1 até o valor informado. Quando a divisão não deixa resto, o número testado é um divisor e entra na lista de resultados.
-
-A verificação usa o operador módulo (`%`):
+O programa percorre os valores do intervalo e verifica quais dividem o número informado sem deixar resto. Para isso, utiliza o operador módulo (`%`).
 
 ```python
-numero % divisor
+numero % divisor == 0
 ```
 
-Se o resultado for `0`, a divisão é exata.
+Quando a expressão é verdadeira, o valor testado é um divisor.
 
-## O que pratiquei
+## Conceitos praticados
 
 - Entrada e conversão de dados
 - Laço `for`
@@ -25,13 +23,13 @@ Se o resultado for `0`, a divisão é exata.
 
 ## Como executar
 
-Com Python 3 instalado, rode:
+Com Python 3 instalado:
 
 ```bash
 python divisivel.py
 ```
 
-O projeto usa apenas recursos da biblioteca padrão do Python.
+O projeto utiliza apenas a biblioteca padrão do Python.
 
 ## Arquivos
 
@@ -43,4 +41,4 @@ divisivel/
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
