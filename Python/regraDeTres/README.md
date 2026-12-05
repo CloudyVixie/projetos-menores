@@ -1,20 +1,18 @@
 # Regra de Três
 
-Uma calculadora em Python para resolver problemas de regra de três a partir de três valores conhecidos.
+Calculadora de terminal em Python para resolver proporções a partir de três valores conhecidos.
 
 ## Como funciona
 
-O programa recebe os valores de uma proporção e calcula o que falta. Também permite escolher qual parte da relação será calculada.
-
-Uma proporção pode ser representada assim:
+O programa recebe os valores de uma proporção e calcula o termo desconhecido. A relação pode ser representada por:
 
 ```text
 a / b = c / x
 ```
 
-O cálculo usa a multiplicação cruzada para encontrar o valor desconhecido.
+O cálculo utiliza multiplicação cruzada para encontrar o valor ausente.
 
-## O que pratiquei
+## Conceitos praticados
 
 - Funções, parâmetros e retornos
 - Operações matemáticas
@@ -24,13 +22,13 @@ O cálculo usa a multiplicação cruzada para encontrar o valor desconhecido.
 
 ## Como executar
 
-Com Python 3 instalado, rode:
+Com Python 3 instalado:
 
 ```bash
 python regraDeTres.py
 ```
 
-O projeto usa recursos da biblioteca padrão do Python.
+Não é necessário instalar bibliotecas externas.
 
 ## Arquivos
 
@@ -42,4 +40,4 @@ regraDeTres/
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
