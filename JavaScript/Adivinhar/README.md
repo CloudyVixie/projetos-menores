@@ -1,27 +1,26 @@
 # Adivinhar
 
-Um jogo simples de navegador feito com HTML, CSS e JavaScript. A ideia é descobrir o número escolhido e acompanhar as tentativas.
+Jogo de navegador desenvolvido com HTML, CSS e JavaScript. O objetivo é descobrir o número definido pelo programa por meio de tentativas.
 
 ## Como funciona
 
-O jogo trabalha com um número entre 0 e 100. A cada palpite, a página informa se o valor escolhido ficou acima ou abaixo do número secreto e conta as tentativas realizadas.
+O jogo trabalha com um número entre 0 e 100. Depois de cada palpite, a interface informa se o valor enviado está acima ou abaixo do número definido e atualiza a quantidade de tentativas.
 
-No código atual, o número definido é `43`.
+No código atual, o número utilizado é `43`.
 
-## O que pratiquei
+## Conceitos praticados
 
 - Manipulação do DOM
 - Eventos de clique
 - Variáveis com `let` e `const`
-- Condições com `if` e `else if`
+- Condições
 - Operadores de comparação e lógicos
 - Template strings
-- Atualização de texto com `textContent`
-- Contagem de tentativas
+- Atualização de conteúdo com `textContent`
 
 ## Como executar
 
-Não há dependências para instalar. Abra o arquivo `index.html` em um navegador.
+Não há dependências para instalar. Abra `index.html` em um navegador.
 
 ## Arquivos
 
@@ -35,4 +34,4 @@ Adivinhar/
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
