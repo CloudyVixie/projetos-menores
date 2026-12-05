@@ -1,4 +1,3 @@
-
 from InquirerPy import prompt
 import random
 
@@ -29,14 +28,20 @@ def selecionar_opcao(mensagem, escolhas):
 
 def criar_jogador():
 
-    nome = input("Digite o nome do personagem: ")
+    while True:
+        nome = input("Digite o nome do personagem: ").strip()
+
+        if nome:
+            break
+
+        print("O nome não pode ficar vazio.")
 
     escolhas_classes = [
         {
             "name": (
                 f"{nome_classe.capitalize()} | "
                 f"Vida: {atributos['vida']} | "
-                f"Velocidade: {atributos['velocidade']}s | "
+                f"Intervalo de ataque: {atributos['velocidade']} rounds | "
                 f"Dano: {atributos['dano']}"
             ),
             "value": nome_classe
@@ -70,11 +75,10 @@ def criar_jogador():
 
     arma = buscar_arma(arma_escolhida)
 
-    if not classe or not arma:
-        raise ValueError("Erro ao carregar classe ou arma!")
+    if classe is None or arma is None:
+        raise ValueError("Não foi possível carregar a classe ou a arma escolhida.")
 
     player = Personagem(nome, classe, arma)
-
     cadastrar_jogador(player)
 
     return player
@@ -88,6 +92,9 @@ def gerar_oponente():
     classe_oponente = buscar_classe(nome_classe)
     arma_oponente = buscar_arma(nome_arma)
 
+    if classe_oponente is None or arma_oponente is None:
+        raise ValueError("Não foi possível carregar os dados do oponente.")
+
     return Personagem(
         "Oponente",
         classe_oponente,
@@ -97,7 +104,9 @@ def gerar_oponente():
 
 def atacar(atacante, round_atual):
 
-    if round_atual % atacante.velocidade != 0:
+    # O primeiro ataque acontece no round 1.
+    # Depois, o intervalo depende da velocidade da classe.
+    if (round_atual - 1) % atacante.velocidade != 0:
         return 0, None
 
     if atacante.durabilidade_atual > 0:
@@ -138,12 +147,11 @@ def comparar_atributos(player, oponente):
 
     print(
         f"{'Velocidade':<15}"
-        f"{str(player.velocidade) + 's':<18}"
-        f"{str(oponente.velocidade) + 's'}"
+        f"{str(player.velocidade) + ' rounds':<18}"
+        f"{str(oponente.velocidade) + ' rounds'}"
     )
 
     print(f"{'Dano base':<15}{player.dano:<18}{oponente.dano}")
-
     print(f"{'Arma':<15}{player.arma.nome:<18}{oponente.arma.nome}")
 
     print(
@@ -160,7 +168,6 @@ def combater(player, oponente):
     round_atual = 0
 
     print("\n========== INÍCIO DO COMBATE ==========")
-
     print(f"\n{player.nome}: {player.classe.nome} | {player.arma.nome}")
     print(f"{oponente.nome}: {oponente.classe.nome} | {oponente.arma.nome}")
 
@@ -170,6 +177,8 @@ def combater(player, oponente):
 
         print(f"\n========== ROUND {round_atual} ==========")
 
+        # Os dois ataques são calculados antes de aplicar o dano.
+        # Assim, ataques no mesmo round podem terminar em empate.
         dano_player, mensagem_player = atacar(player, round_atual)
         dano_oponente, mensagem_oponente = atacar(oponente, round_atual)
 
@@ -190,17 +199,14 @@ def combater(player, oponente):
     print(f"Rounds disputados: {round_atual}")
 
     if player.vida > 0:
-
         vencedor = "jogador"
         print(f"\nVENCEDOR: {player.nome}!")
 
     elif oponente.vida > 0:
-
         vencedor = "oponente"
         print(f"\nVENCEDOR: {oponente.nome}!")
 
     else:
-
         vencedor = "empate"
         print("\nO COMBATE TERMINOU EM EMPATE!")
 
@@ -234,10 +240,9 @@ def iniciar_jogo():
     while continuar:
 
         player.restaurar()
-
         oponente = gerar_oponente()
 
-        vencedor, rounds = combater(player, oponente)
+        vencedor, _ = combater(player, oponente)
 
         if vencedor == "jogador":
 
