@@ -1,12 +1,8 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,45:0b2740,100:123e5a&height=190&section=header&text=projetos-menores&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=experimentos%20%7C%20estudos%20%7C%20pequenas%20ideias&descAlignY=65&descSize=16&animation=fadeIn" width="100%"/>
-</div>
+# Projetos menores
 
-# Sobre o repositório
+Repositório de exercícios, ferramentas e aplicações desenvolvidas durante meus estudos de programação. Cada pasta reúne um projeto independente, organizado por linguagem.
 
-Este repositório reúne projetos pequenos que fiz durante os estudos. Aqui ficam exercícios, testes com tecnologias e ferramentas que surgiram de ideias ou necessidades do dia a dia.
-
-Os projetos são separados por linguagem para facilitar a consulta. Aplicações maiores, com estrutura própria de frontend, backend ou banco de dados, ficam em repositórios separados.
+A proposta é registrar a evolução prática: testar conceitos, resolver problemas pequenos e experimentar bibliotecas sem misturar tudo em uma única aplicação.
 
 ## Organização
 
@@ -14,37 +10,41 @@ Os projetos são separados por linguagem para facilitar a consulta. Aplicações
 projetos-menores/
 ├── JavaScript/
 │   ├── Adivinhar/
-│   ├── BotDiscord/
-│   ├── Organizador/
-│   ├── Pokedex/
-│   └── SensibilityFinder/
+│   └── Pokedex/
 ├── Python/
+│   ├── CalculadoraProbabilidadeEventosIndependentes/
+│   ├── divisivel/
+│   ├── DueloRPG/
+│   ├── LeagueOfLegendsSorter/
+│   ├── ListaComprasPOO/
+│   ├── regraDeTres/
+│   ├── sorteador/
+│   └── songDownloader/
 ├── LICENSE
 └── README.md
 ```
 
-## Projetos em JavaScript
+## Projetos
 
-| Projeto | Descrição |
-| --- | --- |
-| [Adivinhar](JavaScript/Adivinhar/) | Jogo de navegador para descobrir um número. |
-| [BotDiscord](JavaScript/BotDiscord/) | Bot com comandos de barra para registrar pérolas e enviar mensagens. |
-| [Organizador](JavaScript/Organizador/) | Organiza palavras ou nomes em ordem alfabética. |
-| [Pokédex](JavaScript/Pokedex/) | Consulta dados de Pokémon pela PokéAPI. |
-| [SensibilityFinder](JavaScript/SensibilityFinder/) | Calculadora de sensibilidade para jogos de mira, com contas e histórico. |
-
-## Projetos em Python
-
-A pasta `Python` reúne exercícios e programas menores, como calculadoras, ferramentas de sorteio e projetos de prática com orientação a objetos.
+| Projeto | Linguagem | Descrição |
+| --- | --- | --- |
+| [Adivinhar](JavaScript/Adivinhar/) | JavaScript | Jogo de navegador baseado em tentativas para descobrir um número. |
+| [Pokédex](JavaScript/Pokedex/) | JavaScript | Consulta informações de Pokémon pela PokéAPI. |
+| [Calculadora de Probabilidade](Python/CalculadoraProbabilidadeEventosIndependentes/) | Python | Calcula o número de tentativas necessário para alcançar uma probabilidade acumulada. |
+| [Divisível](Python/divisivel/) | Python | Lista os divisores de um número inteiro. |
+| [DueloRPG](Python/DueloRPG/) | Python | Combate por turnos com classes, armas e dados persistidos em SQLite. |
+| [League of Legends Sorter](Python/LeagueOfLegendsSorter/) | Python | Sorteia campeões por posição. |
+| [Lista de Compras POO](Python/ListaComprasPOO/) | Python | Organiza produtos e calcula o total de uma lista de compras usando classes e objetos. |
+| [Regra de Três](Python/regraDeTres/) | Python | Resolve cálculos de regra de três a partir de três valores conhecidos. |
+| [Sorteador](Python/sorteador/) | Python | Realiza sorteios com números, nomes e listas. |
+| [Song Downloader](Python/songDownloader/) | Python | Utiliza yt-dlp para baixar áudio de URLs compatíveis. |
 
 ## Tecnologias
 
-Python aparece em boa parte dos projetos. Também há experiências com JavaScript, HTML, CSS, SQL e outras ferramentas estudadas ao longo do tempo.
+Os projetos utilizam principalmente Python e JavaScript, além de HTML, CSS, SQL e bibliotecas específicas de cada aplicação.
 
-## Estudos atuais
+As dependências e instruções de execução são descritas no README de cada projeto, quando necessárias.
 
-Python, Java, JavaScript, PHP e SQL.
+## Licença
 
----
-
-Os projetos são atualizados conforme estudo novas ferramentas ou desenvolvo ideias.
+Consulte o arquivo [LICENSE](LICENSE) para conhecer os termos de uso.
