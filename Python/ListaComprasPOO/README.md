@@ -1,30 +1,30 @@
 # Lista de Compras com POO
 
-Este programa em Python monta uma lista de compras e serve para praticar Programação Orientada a Objetos.
+Programa de terminal em Python para montar uma lista de compras e calcular o valor total.
 
-## Como funciona
+## Como o código funciona
 
-Cada item é criado como um objeto da classe `Produto`, que reúne informações como nome, quantidade e valor. Ao final, o programa organiza os dados e salva um arquivo de texto com os produtos e o total da compra.
+Cada produto é representado por um objeto da classe `Produto`, que reúne seus dados, como nome, quantidade e valor. Ao final, o programa organiza os itens e gera um arquivo de texto com a lista e o total calculado.
 
-## O que pratiquei
+## Conceitos praticados
 
 - Classes e objetos
 - Atributos e métodos
 - Construtores
 - Listas de objetos
 - Laços e entrada de dados
-- Cálculos
+- Operações matemáticas
 - Escrita em arquivos
 
 ## Como executar
 
-Com Python 3 instalado, rode:
+Com Python 3 instalado:
 
 ```bash
 python ListaComprasPOO.py
 ```
 
-O código usa os módulos `time` e `os`, que fazem parte da biblioteca padrão do Python.
+O programa utiliza `time` e `os`, módulos que fazem parte da biblioteca padrão do Python.
 
 ## Arquivos
 
@@ -34,8 +34,8 @@ ListaComprasPOO/
 └── README.md
 ```
 
-O programa gera um arquivo `.txt` com os itens e o valor total.
+A execução gera um arquivo `.txt` com os produtos e o valor total.
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
