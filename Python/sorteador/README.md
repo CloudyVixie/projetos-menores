@@ -1,15 +1,14 @@
 # Sorteador
 
-Um programa em Python para fazer sorteios com números, nomes e itens de listas.
+Programa de terminal em Python para realizar sorteios com números, nomes e listas.
 
-## O que dá para sortear
+## Como funciona
 
-O programa oferece opções de sorteio, incluindo números, nomes e valores dentro de um intervalo. As escolhas aleatórias são feitas com o módulo `random`.
+O programa recebe as opções informadas e utiliza o módulo `random` para selecionar resultados aleatórios. Os tipos de sorteio disponíveis podem ser escolhidos na própria interface.
 
-## O que pratiquei
+## Conceitos praticados
 
 - Listas e strings
-- Números e intervalos
 - Funções
 - Laços e condições
 - Entrada de dados
@@ -17,7 +16,7 @@ O programa oferece opções de sorteio, incluindo números, nomes e valores dent
 
 ## Como executar
 
-Com Python 3 instalado, rode:
+Com Python 3 instalado:
 
 ```bash
 python sorteador.py
@@ -35,4 +34,4 @@ sorteador/
 
 ## Licença
 
-Este projeto usa a licença MIT do repositório principal.
+Este projeto utiliza a licença MIT do repositório principal.
